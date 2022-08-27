@@ -1,12 +1,13 @@
 Na plataforma as pessoas que podem ter interação com o negócio são:
 
-*** Cliente**
+
+* **Cliente**
 
 O cliente pode realizar o seu pedido por meio do aplicativo.
-*** Prestador de Serviço**
+* **Prestador de Serviço**
 
 O prestador de serviço divulga suas funções no ambiente de négocio.
 
-*** Funcionários da ServiceEasy**
+* **Funcionários da ServiceEasy**
 
 Os funcionários tem as informações de cada pedido.
