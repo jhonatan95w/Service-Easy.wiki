@@ -1,0 +1,1 @@
+ServiceEasy é uma plataforma de prestação de serviços
