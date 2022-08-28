@@ -4,7 +4,6 @@
 * [Integrantes do Grupo](https://github.com/jhonatan95w/Service-Easy/wiki/Integrantes-do-Grupo)
 
 **Aplicação**
-
 * [Introdução da Aplicação](https://github.com/jhonatan95w/Service-Easy/wiki/Introdução-da-Aplicação)
 
 
