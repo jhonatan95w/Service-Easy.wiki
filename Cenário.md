@@ -1,1 +1,0 @@
-Com a constante evolução tecnológica dos meios de serviços por meio de aplicativos como a Uber e o Ifood. A ServiceEasy chegou no mercado para facilitar ainda mais a vida da população, onde que por meio dela você pode contratar prestadores de serviço que realizam tarefas que  vão das mais simples até as mais complexas com apenas um clique.
