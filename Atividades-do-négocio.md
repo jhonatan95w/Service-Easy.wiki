@@ -83,9 +83,7 @@ Com as fronteiras definidas podemos determinar as atividades que cada um dos qua
 * Entrada: Mensagem (motivo).
 * Saída: Mensagem.
 
-
-
-# **Gerentes/Dono
+# **Gerentes/Dono**
 
 **1.Adicionar funcionário**
 *Entrada: Dados pessoais do funcionário.
@@ -120,6 +118,6 @@ Com as fronteiras definidas podemos determinar as atividades que cada um dos qua
 * Saída: Mensagem.
 
 **9. Contatar com outros usuários**
-*Entrada: Mensagem.
-*Saída: Mensagem.
+* Entrada: Mensagem.
+* Saída: Mensagem.
 
