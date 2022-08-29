@@ -53,7 +53,15 @@ Com as fronteiras definidas podemos determinar as atividades que cada um dos qua
 * Entrada: Dados que serão alterados ou adicionados
 * Saída: Confirmação ou não da alteração dos dados.
 
-**5. Cancelar o cadastro**
+**5. Contatar ou responder o cliente**
+* Entrada: Mensagens.
+* Saída: Mensagens.
+
+**6. Cancelar o pedido**
+* Entrada: Confirmação da escolha.
+* Saída: Confirmação ou não do cancelamento.
+
+**7. Cancelar o cadastro**
 * Entrada: Senha 
 * Saída: Confirmação do cancelamento
 
