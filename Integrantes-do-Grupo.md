@@ -21,6 +21,9 @@ Cursando Ciência da Computação na Universidade Presbiteriana Mackenzie.
 
 Cursando Ciência da Computação na Universidade Presbiteriana Mackenzie
 
+* Pretendo começar a estagiar na área de TI.
+* Conhecimento em C, C++, Python e SQL.
+
 ***
 
 **Luiz Felipe Isobata Yoshiassu**
