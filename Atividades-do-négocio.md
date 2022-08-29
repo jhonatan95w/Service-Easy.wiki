@@ -68,16 +68,16 @@ Com as fronteiras definidas podemos determinar as atividades que cada um dos qua
 * Saída: Mostra os pedidos de reembolso de acordo com a filtragem.
 
 **3. Enviar para supervisores os reembolsos válidos**
-*Entrada: Adicionar o ID do reembolso.
-*Saída: Confirmação ou não do envio.
+* Entrada: Adicionar o ID do reembolso.
+* Saída: Confirmação ou não do envio.
 
 **4. Visualização as reclamações**
 * Entrada: Filtrar as reclamações
 * Saída: Mostra as reclamações de acordo com a filtragem.
 
 **5. Confirmar os cadastros de cliente e prestadores de serviços**
-*Entrada: Confirmar a escolha.
-*Saída: Confirmação ou não do cadastro.
+* Entrada: Confirmar a escolha.
+* Saída: Confirmação ou não do cadastro.
 
 **6. Contatar com o gerente**
 * Entrada: Mensagem (motivo).
