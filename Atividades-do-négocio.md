@@ -34,4 +34,25 @@ Com as fronteiras definidas podemos determinar as atividades que cada um dos qua
 * Entrada: Senha 
 * Saída: Confirmação do cancelamento
 
+**Prestador de Serviço**
+
+**1. Realizar o cadastro**
+* Entrada: Dados pessoais (Nome, Endereço, Telefone, entre outros).
+* Saída: Confirmação de sucesso ou não do cadastro.
+
+**3. Visualizar o perfil do cliente**
+* Entrada: Cliente escolhido
+* Saída: Informações do Cliente
+
+**6. Publica serviço**
+* Entrada: Dados do serviço ( Tipo de serviço, Horário, Preço, entre outros). 
+* Saída: Mostra a publicação do serviço
+
+**7. Alterar os dados cadastrados**
+* Entrada: Dados que serão alterados ou adicionados
+* Saída: Confirmação ou não da alteração dos dados.
+
+**8. Cancelar o cadastro**
+* Entrada: Senha 
+* Saída: Confirmação do cancelamento
 
