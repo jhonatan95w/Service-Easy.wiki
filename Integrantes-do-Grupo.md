@@ -19,6 +19,8 @@ Cursando Ciência da Computação na Universidade Presbiteriana Mackenzie.
 
 **Ian Theodoro Campanha**
 
+Cursando Ciência da Computação na Universidade Presbiteriana Mackenzie
+
 ***
 
 **Luiz Felipe Isobata Yoshiassu**
