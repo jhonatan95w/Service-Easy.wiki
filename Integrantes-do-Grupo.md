@@ -23,5 +23,7 @@ Cursando Ciência da Computação na Universidade Presbiteriana Mackenzie.
 
 **Luiz Felipe Isobata Yoshiassu**
 
+Cursando Ciência da Computação na Universidade Presbiteriana Mackenzie
+
 ***
 
