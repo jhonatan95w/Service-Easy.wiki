@@ -1,6 +1,6 @@
 Com as fronteiras definidas podemos determinar as atividades que cada um dos quatro usuários têm no aplicativo:
 
-#**Cliente**
+# **Cliente**
 
 **1. Realizar o cadastro**
 * Entrada: Dados pessoais (Nome, Endereço, Telefone, entre outros).
@@ -35,7 +35,7 @@ Com as fronteiras definidas podemos determinar as atividades que cada um dos qua
 * Saída: Confirmação do cancelamento
 
 
-#**Prestador de Serviço**
+# **Prestador de Serviço**
 
 **1. Realizar o cadastro**
 * Entrada: Dados pessoais (Nome, Endereço, Telefone, entre outros).
