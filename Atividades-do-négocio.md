@@ -34,6 +34,7 @@ Com as fronteiras definidas podemos determinar as atividades que cada um dos qua
 * Entrada: Senha 
 * Saída: Confirmação do cancelamento
 
+
 **Prestador de Serviço**
 
 **1. Realizar o cadastro**
