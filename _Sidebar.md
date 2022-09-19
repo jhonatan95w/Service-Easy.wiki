@@ -7,7 +7,7 @@
 * [Introdução da Aplicação](https://github.com/jhonatan95w/Service-Easy/wiki/Introdução-da-Aplicação)
 * [Fronteiras do negócio](https://github.com/jhonatan95w/Service-Easy/wiki/Froteiras-do-negócio)
 * [Atividades do negócio](https://github.com/jhonatan95w/Service-Easy/wiki/Atividades-do-négocio)
-* [Casos de Uso]
+* [Casos de Uso](https://github.com/jhonatan95w/Service-Easy/wiki/Casos-de-Uso)
 
 
 
