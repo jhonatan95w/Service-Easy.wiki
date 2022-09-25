@@ -8,7 +8,7 @@ Aluno: Ian Theodoro Campanhã - 42013178
 * Sumário: Permitir que o Cliente agende um serviço na Plataforma
 * Complexidade: Baixa
 * Pré-Condições: Cadastro do Cliente na Plataforma
-* Pós-Condições: Informações sobre o pedido são enviadas por e-mail ao Consumidor
+* Pós-Condições: Informações sobre o pedido são armazenadas na plataforma
 * Ponto de inclusão: Nenhum
 * Ponto de extensão: Nenhum
 
