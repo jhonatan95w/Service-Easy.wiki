@@ -8,6 +8,6 @@
 * [Fronteiras do negócio](https://github.com/jhonatan95w/Service-Easy/wiki/Froteiras-do-negócio)
 * [Atividades do negócio](https://github.com/jhonatan95w/Service-Easy/wiki/Atividades-do-négocio)
 * [Casos de Uso](https://github.com/jhonatan95w/Service-Easy/wiki/Casos-de-Uso)
-* [Especificação de Casos de Uso]()
+* [Especificação de Casos de Uso](https://github.com/jhonatan95w/Service-Easy/wiki/Especificação-de-Cenário-de-Caso-de-Uso)
 
 
