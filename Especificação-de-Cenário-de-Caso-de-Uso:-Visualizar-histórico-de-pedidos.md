@@ -4,15 +4,15 @@
 
 ## Visualizar Histórico de Pedidos
 
-Atores: Cliente
-Nome: Visualizar Histórico de Pedidos
-Descrição: Permitir que o Cliente visualize todos os pedidos feitos na Plataforma
-Complexidade: Baixa
-Regras de Negócio: Não possui
-Pré-Condições: Cadastro do Cliente na Plataforma
-Pós-Condições: Não possui
-Ponto de inclusão: Nenhum
-Ponto de extensão: Nenhum
+* Atores: Cliente
+* Nome: Visualizar Histórico de Pedidos
+* Descrição: Permitir que o Cliente visualize todos os pedidos feitos na Plataforma
+* Complexidade: Baixa
+* Regras de Negócio: Não possui
+* Pré-Condições: Cadastro do Cliente na Plataforma
+* Pós-Condições: Não possui
+* Ponto de inclusão: Nenhum
+* Ponto de extensão: Nenhum
 
 ### Fluxo Principal
 |Ações do Ator |Ações do sistema|
