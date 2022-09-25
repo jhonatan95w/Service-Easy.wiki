@@ -22,6 +22,6 @@
 |3-O ator visualiza o histórico de pedidos.||
 |4-O ator escolhe visualizar os detalhes de um pedido.||
 ||5-O sistema mostra todos os detalhes do pedido escolhido.|
-|6-O ator visualiza os detalhes da solicitação||
+|6-O ator visualiza os detalhes da solicitação.||
 
 
