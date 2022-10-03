@@ -9,6 +9,6 @@
 ## Histórico de pedidos
 ![image](https://user-images.githubusercontent.com/84647589/193491926-1df17595-8af0-490b-a6fd-e15d7f45726d.png)
 ## Detalhes do pedido
-![image](https://user-images.githubusercontent.com/84647589/193491961-0b09d7bc-4e5a-4d03-a9ba-48ec0959ca59.png)
+![image](https://user-images.githubusercontent.com/84647589/193494532-598b85fe-a794-4bc8-9a0e-361736c49d8e.png)
 
 
