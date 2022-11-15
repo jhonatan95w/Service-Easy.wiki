@@ -10,4 +10,4 @@
 * [Casos de Uso](https://github.com/jhonatan95w/Service-Easy/wiki/Casos-de-Uso)
 * [Especificação de Casos de Uso](https://github.com/jhonatan95w/Service-Easy/wiki/Especificação-de-Cenário-de-Caso-de-Uso)
 * [Prototipação](https://github.com/jhonatan95w/Service-Easy/wiki/Prototipa%C3%A7%C3%A3o)
-
+* [Diagrama de Classe de Domínio](https://github.com/jhonatan95w/Service-Easy/wiki/Diagrama-de-Classe-de-Domínio)
