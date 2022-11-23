@@ -16,8 +16,7 @@ Aluno: Diego Brian Park - 42030528
 1. Prestador de serviço solicita a publicação do anúncio
 2. Sistema solicita os detalhes do serviço
 3. Prestador de serviço envia os detalhes do anúncio
-4. Sistema exibe o serviço na plataforma
-5. Anúncio de serviço realizado
+4. Sistema anuncia o serviço na plataforma
 
 # Fluxo Alternativo
 
