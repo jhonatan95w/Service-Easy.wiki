@@ -17,7 +17,7 @@
 ### Fluxo Principal
 |Ações do Ator |Ações do sistema|
 |-------- |----------|
-|1-O ator clica em "Visualizar histórico".||
+|1-O ator escolhe a opção de "Visualizar histórico".||
 ||2- O sistema retorna o histórico de pedidos pertencentes ao ator.|
 |3-O ator visualiza o histórico de pedidos.||
 |4-O ator escolhe visualizar os detalhes de um pedido.||
